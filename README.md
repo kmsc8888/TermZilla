@@ -28,7 +28,11 @@ Windows 10 / 11에 기본 내장된 **`.NET Framework 4.8`** 기반 네이티브
 | **Windows 설치형 (권장)** | [Releases에서 `TermZilla-Setup-x.x.x.exe` 다운로드](https://github.com/kmsc8888/TermZilla/releases/latest) | 사용자 폴더 자동 설치 · 시작 메뉴/바탕화면 바로가기 · `ssh://` 프로토콜 연동 · UAC 없는 자동 업데이트 지원 |
 | **포터블 (무설치)** | [Releases에서 `TermZilla-x.x.x-win-x64-portable.zip` 다운로드](https://github.com/kmsc8888/TermZilla/releases/latest) | 압축 해제 후 `TermZilla.exe` 바로 실행 (~5.4 MB) |
 
-> **차등(Delta) 자동 업데이트**: 최초 설치 후 새 버전이 배포되면, 프로그램 실행 시 `manifest.json`의 SHA-256 해시를 비교해 **변경된 파일만 부분 다운로드**한 뒤 안전하게 자동 업데이트됩니다.
+### 기존 사용자 업데이트
+
+시작할 때 새 버전 안내가 나타나면 먼저 작업을 저장하세요. 업데이트를 승인하면 변경된 파일만 내려받아 SHA-256 값을 확인하고, 열린 연결을 종료한 뒤 앱을 다시 시작합니다. 안내를 닫았거나 한 버전을 건너뛴 경우 **도움말 → 업데이트 확인**에서 다시 확인할 수 있습니다.
+
+다운로드가 중단되면 기존 버전에서 다시 시도하세요. 앱이 열리지 않으면 [릴리스 목록](https://github.com/kmsc8888/TermZilla/releases)에서 설치 파일을 받아 같은 폴더에 설치하세요. 세션과 설정은 Windows 사용자별로 `%APPDATA%\TermZilla\workspace.json`에 저장됩니다.
 
 ---
 
